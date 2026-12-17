@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080f1d"><meta name="description" content="MINHA ROTINA — seu espaço pessoal de organização">
+<link rel="manifest" href="manifest.json"><link rel="stylesheet" href="styles.css">
+<title>MINHA ROTINA</title>
+</head>
+<body>
+<div class="app">
+<aside class="sidebar">
+  <div class="brand"><div class="brandmark">M</div><div><b>MINHA ROTINA</b><small>SEU ESPAÇO PESSOAL</small></div></div>
+  <div class="navlabel">MENU PRINCIPAL</div>
+  <button class="nav active" data-page="home">⌂ <span>Visão geral</span></button>
+  <button class="nav" data-page="tasks">▤ <span>Minhas tarefas</span></button>
+  <button class="nav" data-page="habits">◷ <span>Hábitos</span></button>
+  <button class="nav" data-page="study">▣ <span>Estudos</span></button>
+  <button class="nav" data-page="goals">◎ <span>Metas</span></button>
+  <div class="sidebottom"><div class="sync"><i></i><span>Salvo neste dispositivo</span></div><small>Versão inicial · 0.1</small></div>
+</aside>
+<main class="main">
+<header><div><div class="eyebrow" id="todayLabel">SEU DIA</div><h1 id="pageTitle">Visão geral</h1></div><button class="addtop" id="quickAdd">＋ Nova tarefa</button></header>
+<section id="home" class="page show">
+  <div class="welcome"><div><span class="eyebrow">BEM-VINDO AO SEU ESPAÇO</span><h2>Um passo de cada vez.</h2><p>Organize seu dia, acompanhe seus hábitos e avance nas suas metas.</p></div><div class="welcomeicon">✦</div></div>
+  <div class="stats">
+    <article class="stat"><span>TAREFAS PENDENTES</span><strong id="pendingCount">0</strong><small>O que ainda precisa ser feito</small></article>
+    <article class="stat"><span>HÁBITOS DE HOJE</span><strong id="habitCount">0/0</strong><small>Pequenas ações, todos os dias</small></article>
+    <article class="stat"><span>METAS ATIVAS</span><strong id="goalCount">0</strong><small>Seus objetivos em andamento</small></article>
+  </div>
+  <div class="columns"><section class="panel"><div class="panelhead"><div><span class="eyebrow">ORGANIZAÇÃO</span><h3>Próximas tarefas</h3></div><button class="textbtn" data-goto="tasks">Ver todas →</button></div><div id="homeTasks" class="items empty">Nenhuma tarefa por enquanto.</div></section>
+  <section class="panel"><div class="panelhead"><div><span class="eyebrow">CONSTÂNCIA</span><h3>Hábitos de hoje</h3></div><button class="textbtn" data-goto="habits">Ver hábitos →</button></div><div id="homeHabits" class="items empty">Adicione seus primeiros hábitos.</div></section></div>
+</section>
+<section id="tasks" class="page"><div class="panel"><div class="panelhead"><div><span class="eyebrow">LISTA DE AÇÕES</span><h3>Minhas tarefas</h3></div><button class="primary" data-add="task">＋ Adicionar tarefa</button></div><form id="taskForm" class="addform"><input id="taskInput" placeholder="O que você precisa fazer?" maxlength="120" required><select id="taskCategory"><option>Rotina</option><option>Estudos</option><option>Saúde</option><option>Pessoal</option></select><input id="taskDate" type="date"><button class="primary">Adicionar</button></form><div id="taskList" class="items empty">Suas tarefas aparecerão aqui.</div></div></section>
+<section id="habits" class="page"><div class="panel"><div class="panelhead"><div><span class="eyebrow">CONSTÂNCIA DIÁRIA</span><h3>Meus hábitos</h3></div><button class="primary" data-add="habit">＋ Novo hábito</button></div><form id="habitForm" class="addform"><input id="habitInput" placeholder="Ex.: Ler 10 páginas" maxlength="100" required><button class="primary">Criar hábito</button></form><div id="habitList" class="items empty">Crie hábitos que deseja acompanhar.</div></div></section>
+<section id="study" class="page"><div class="panel"><div class="panelhead"><div><span class="eyebrow">APRENDIZADO</span><h3>Estudos</h3></div></div><form id="studyForm" class="addform"><input id="studySubject" placeholder="Matéria (ex.: Matemática)" required><input id="studyNote" placeholder="Tarefa, prova ou anotação" required><input id="studyDate" type="date"><button class="primary">Adicionar</button></form><div id="studyList" class="items empty">Organize matérias, atividades e provas.</div></div></section>
+<section id="goals" class="page"><div class="panel"><div class="panelhead"><div><span class="eyebrow">DIREÇÃO E PROGRESSO</span><h3>Minhas metas</h3></div></div><form id="goalForm" class="addform"><input id="goalInput" placeholder="Qual é sua meta?" maxlength="120" required><input id="goalDate" type="date"><button class="primary">Criar meta</button></form><div id="goalList" class="items empty">Defina objetivos que deseja alcançar.</div></div></section>
+<footer>MINHA ROTINA <span>Organização simples. Progresso real.</span></footer>
+</main></div>
+<div class="toast" id="toast"></div><script src="app.js"></script>
+</body></html>
