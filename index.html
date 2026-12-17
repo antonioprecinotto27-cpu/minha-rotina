@@ -7,7 +7,8 @@
 <title>MINHA ROTINA</title>
 </head>
 <body>
-<div class="app">
+<section id="authPanel" class="authwrap"><div class="authcard"><div class="brandmark">M</div><span class="eyebrow">SUA ORGANIZAÇÃO, EM TODO LUGAR</span><h1>MINHA ROTINA</h1><p>Entre ou crie sua conta para sincronizar tarefas, hábitos, estudos e metas entre seus dispositivos.</p><form id="loginForm"><input id="authEmail" type="email" placeholder="Seu e-mail" autocomplete="email" required><input id="authPassword" type="password" placeholder="Sua senha" autocomplete="current-password" minlength="6" required><button class="primary" id="authSubmit">Entrar</button></form><button class="textbtn signup" id="signupBtn" type="button">Criar uma conta</button><div id="authMessage" class="authmessage" aria-live="polite"></div><small>Se a confirmação por e-mail estiver ativada, confirme seu endereço antes de entrar.</small></div></section>
+<div id="appShell" class="app" hidden>
 <aside class="sidebar">
   <div class="brand"><div class="brandmark">M</div><div><b>MINHA ROTINA</b><small>SEU ESPAÇO PESSOAL</small></div></div>
   <div class="navlabel">MENU PRINCIPAL</div>
@@ -16,7 +17,7 @@
   <button class="nav" data-page="habits">◷ <span>Hábitos</span></button>
   <button class="nav" data-page="study">▣ <span>Estudos</span></button>
   <button class="nav" data-page="goals">◎ <span>Metas</span></button>
-  <div class="sidebottom"><div class="sync"><i></i><span>Salvo neste dispositivo</span></div><small>Versão inicial · 0.1</small></div>
+  <div class="sidebottom"><div class="sync"><i id="syncDot"></i><span id="syncText">Entre para sincronizar</span></div><div class="accountline"><small id="userEmail"></small><button id="logoutBtn" class="textbtn" hidden>Sair</button></div><small>Versão inicial · 0.1</small></div>
 </aside>
 <main class="main">
 <header><div><div class="eyebrow" id="todayLabel">SEU DIA</div><h1 id="pageTitle">Visão geral</h1></div><button class="addtop" id="quickAdd">＋ Nova tarefa</button></header>
@@ -36,5 +37,5 @@
 <section id="goals" class="page"><div class="panel"><div class="panelhead"><div><span class="eyebrow">DIREÇÃO E PROGRESSO</span><h3>Minhas metas</h3></div></div><form id="goalForm" class="addform"><input id="goalInput" placeholder="Qual é sua meta?" maxlength="120" required><input id="goalDate" type="date"><button class="primary">Criar meta</button></form><div id="goalList" class="items empty">Defina objetivos que deseja alcançar.</div></div></section>
 <footer>MINHA ROTINA <span>Organização simples. Progresso real.</span></footer>
 </main></div>
-<div class="toast" id="toast"></div><script src="app.js"></script>
+<div class="toast" id="toast"></div><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="app.js"></script>
 </body></html>
